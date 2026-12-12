@@ -1,5 +1,5 @@
 const COMPILER_VERSION = "1.0.2";
-const TYPESCRIPT_VERSION = "6.0.2";
+const TYPESCRIPT_VERSION = "6.0.3";
 const MY_VERSION = COMPILER_VERSION; // Keep in sync
 
 Package.describe({
