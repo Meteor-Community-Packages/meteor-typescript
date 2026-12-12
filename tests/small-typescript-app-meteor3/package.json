@@ -8,8 +8,8 @@
     "visualize": "meteor --production --extra-packages bundle-visualizer"
   },
   "dependencies": {
-    "@babel/runtime": "^7.26.10",
-    "meteor-node-stubs": "^1.2.13",
+    "@babel/runtime": "^7.29.19",
+    "meteor-node-stubs": "^1.2.32",
     "react": "^16.13.0",
     "react-dom": "^16.13.0",
     "tslib": "^2.8.1"
